@@ -1,0 +1,30 @@
+{
+    "files.associations": {
+        "intr-stubs.h": "c",
+        "numbers": "c",
+        "stdlib.h": "c",
+        "string.h": "c",
+        "gdt.h": "c",
+        "syscall.h": "c",
+        "stdio.h": "c",
+        "syscall-nr.h": "c",
+        "interrupt.h": "c",
+        "lib.h": "c",
+        "thread.h": "c",
+        "loader.h": "c",
+        "flags.h": "c",
+        "intrinsic.h": "c",
+        "directory.h": "c",
+        "debug.h": "c",
+        "atomic": "c",
+        "*.inc": "c",
+        "filesys.h": "c",
+        "inode.h": "c",
+        "off_t.h": "c",
+        "file.h": "c",
+        "list.h": "c",
+        "process.h": "c",
+        "random": "c",
+        "malloc.h": "c"
+    }
+}
